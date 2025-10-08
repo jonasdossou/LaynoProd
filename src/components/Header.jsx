@@ -90,14 +90,14 @@ export function Header() {
 
           </nav>
           {/* CTA Button */}
-          {/* <div className="hidden md:block">
+          <div className="hidden md:block">
             <a
                 href="/admin"
                 className="inline-block"
               >
                 <Button className="bg-red hover:bg-secondary/90 text-white">Admin</Button>
               </a>
-          </div> */}
+          </div>
 
           {/* Mobile Menu Button */}
           <button className="md:hidden bg-red text-white p-2 rounded" onClick={() => setIsMenuOpen(!isMenuOpen)}>
@@ -123,12 +123,12 @@ export function Header() {
                 </a>
               ))}
 
-              {/* <a
+              <a
                 href="/admin"
                 className="inline-block"
               >
                 <Button className="bg-red hover:bg-secondary/90 text-white">Admin</Button>
-              </a> */}
+              </a>
             </div>
           </nav>
         )}
