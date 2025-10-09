@@ -140,7 +140,7 @@ export function SponsorsSection() {
                   alt={`Logo ${sponsor.name}`}
                   className="h-25 w-auto object-contain mb-3 transition-all duration-300"
                 />
-                <h4 className="text-base font-semibold text-primary text-center">{sponsor.name}</h4>
+                {/* <h4 className="text-base font-semibold text-primary text-center">{sponsor.name}</h4> */}
               </div>
             ))}
           </div>
