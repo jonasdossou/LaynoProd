@@ -82,9 +82,9 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="text-purple border-t border-white mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
-          <p className="text-sm">© 2024 EventSound. Tous droits réservés.</p>
-          <div className="flex space-x-6 mt-4 md:mt-0">
+        <div className="text-purple border-t border-white mt-8 pt-8 flex flex-col md:flex-row justify-center items-center">
+          <p className="text-sm">© 2025 LaynoProd. Tous droits réservés.</p>
+          {/* <div className="flex space-x-6 mt-4 md:mt-0">
             <a href="#" className="hover:text-primary text-sm transition-colors">
               Mentions légales
             </a>
@@ -94,7 +94,7 @@ export function Footer() {
             <a href="#" className="hover:text-primary text-sm transition-colors">
               CGV
             </a>
-          </div>
+          </div> */}
         </div>
       </div>
     </footer>
