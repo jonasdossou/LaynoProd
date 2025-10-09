@@ -7,7 +7,7 @@ import { Footer } from "./components/Footer.jsx"
 import PersoEvent from './pages/PersoEvent.jsx';
 import ArtisteEvent from './pages/ArtisteEvent.jsx';
 import AdminDashboard from './pages/AdminDashboard.jsx';
-import PaymentSuccess from './pages/PaymentSuccess.jsx';
+// import PaymentSuccess from './pages/PaymentSuccess.jsx';
 import { JoiningSection } from './components/JoiningSection.jsx';
 
 function App() {
