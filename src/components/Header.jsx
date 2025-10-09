@@ -4,6 +4,7 @@
 import { useState, useEffect } from "react"
 import { Button } from "../ui/button"
 import { Menu, X, Music } from "lucide-react"
+import logo from '../assets/Laynoprodlogo.jpg'
 
 export function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
@@ -66,7 +67,8 @@ export function Header() {
           <a href="/" className="flex items-center space-x-2">
             <div className="bg-primary p-2 rounded-lg h-20 w-20">
               {/* <Music className="h-6 w-6 text-white" /> */}
-              <img src="./src/assets/Laynoprodlogo.jpg" alt="" />
+              <img src={logo} alt="Logo du site" />
+              {/* <img src="./src/assets/Laynoprodlogo.jpg" alt="" /> */}
             </div>
             <span className="text-3xl font-bold text-red">LaynoProd</span>
             {/* <p>
